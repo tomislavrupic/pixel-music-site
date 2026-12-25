@@ -149,6 +149,16 @@ html:has(.film-player[open]){overflow:hidden}
 /* Lightweight native audio previews: user-initiated playback only. */
 .listen-section{padding:65px 0 30px;border-top:1px solid var(--line)}
 .listen-section h2{margin-bottom:24px}
+.comparisons{margin:0 0 34px;scroll-margin-top:24px}
+.comparisons h3{margin:0;font-size:clamp(20px,3vw,26px);letter-spacing:-.03em}
+.comparisons p{margin:6px 0 18px;font-size:15px;color:var(--muted)}
+.comparisons>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comparisons a{display:flex;align-items:center;gap:14px;padding:14px 18px 14px 14px;color:var(--muted);background:linear-gradient(118deg,#0d252b,#0b1922);border:1px solid #236468;border-radius:12px;font-size:13px;text-decoration:none}
+.comparisons a:is(:hover,:focus-visible){border-color:var(--cyan)}
+.comparisons strong{display:block;color:var(--ink);font-size:18px;margin-bottom:3px}
+.comparisons img{border-radius:8px;flex-shrink:0}
+.comparisons a span:last-child{margin-left:auto;color:var(--cyan);font-size:22px}
+@media(max-width:740px){.comparisons>div{grid-template-columns:1fr;gap:12px}.comparisons a{gap:10px;padding:12px;font-size:12px}.comparisons img{width:46px;height:46px}}
 .listen-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .listen-card{padding:24px;border:1px solid var(--line);background:#0b171c;min-width:0}
 .listen-card-heading{display:flex;align-items:center;gap:18px;margin-bottom:22px}
@@ -158,6 +168,7 @@ html:has(.film-player[open]){overflow:hidden}
 .listen-card-heading p{margin:0;font-size:12px;color:var(--muted)}
 .listen-card audio{display:block;width:100%;height:42px;accent-color:var(--cyan);color-scheme:dark}
 .audio-download{display:inline-block;margin-top:12px;color:var(--muted);font:11px ui-monospace,SFMono-Regular,Menlo,monospace}
+.compare-take{margin-left:14px;color:var(--cyan)}
 .audio-error{font-size:13px;color:#e0b57d;margin:14px 0 0}
 @media(max-width:700px){.listen-section{padding-top:40px}.listen-grid{grid-template-columns:1fr;gap:16px}.listen-card{padding:18px}.listen-card-heading{gap:14px}.listen-card-heading img{width:72px;height:72px}.listen-card h3{font-size:21px}}
 @media(max-width:480px){nav a.listen-link{display:block}}

@@ -8,6 +8,10 @@ The site features native Create, Library, Voice, Light mode and Taste screenshot
 
 [*Glass Orchard*](https://tomislavrupic.github.io/pixel-music-site/#glass-orchard) previews [ACE Music](https://acemusic.ai) v1 Flash with the 4-bit MLX language model. It was rendered locally in a development build. The 0.5.1 download does not include Flash.
 
+## Compare the takes
+
+[Two Stops Past](https://tomislavrupic.github.io/pixel-music-site/compare-two-stops-past.html) compares the original Ruach FTW vocal with Flash 4-bit and BF16. [Human Error](https://tomislavrupic.github.io/pixel-music-site/compare-human-error.html) compares Ruach FTW and Flash 4-bit. The comparisons use separate listening copies with fixed gain. Their audio loads on demand. The original masters remain local.
+
 ## Publishing
 
 After signing and notarizing a new release, add its DMG to `downloads/`, regenerate SHA256SUMS, and update the download links and `latest.json`. Do not publish app source or credentials.
