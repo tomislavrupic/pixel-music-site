@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="pxl-mark-title">
+  <title id="pxl-mark-title">PXL Music</title>
+  <defs>
+    <linearGradient id="pxl-wave" gradientUnits="userSpaceOnUse" x1="3.5" y1="0" x2="60.5" y2="0">
+      <stop stop-color="#21e6c1"/>
+      <stop offset="1" stop-color="#47c9ff"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#pxl-wave)">
+    <rect x="3.5" y="23" width="9" height="26" rx="3.2"/>
+    <rect x="15.5" y="10" width="9" height="44" rx="3.2"/>
+    <rect x="27.5" y="2" width="9" height="60" rx="3.2"/>
+    <rect x="39.5" y="7" width="9" height="42" rx="3.2"/>
+    <rect x="51.5" y="15" width="9" height="22" rx="3.2"/>
+  </g>
+</svg>
