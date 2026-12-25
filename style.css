@@ -178,6 +178,8 @@ html:has(.film-player[open]){overflow:hidden}
              linear-gradient(110deg,#21e6c1a6,#47c9ffa6) border-box;
 }
 .featured-demo .listen-model{color:#40dbd4}
+.listen-section .section-intro a,.listen-card-heading a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+.listen-card[id]{scroll-margin-top:24px}
 @media(min-width:701px){
   .listen-grid{align-items:start}
   .featured-demo .listen-description{min-height:4.8em}
@@ -196,9 +198,6 @@ html:has(.film-player[open]){overflow:hidden}
   .featured-demo h3{font-size:21px}
 }
 @media(min-width:1180px){
-  .listen-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
-  .listen-card{grid-column:span 3}
-  .listen-card:nth-last-child(-n+3){grid-column:span 2}
   .featured-demo .listen-description{min-height:3.2em}
 }
 

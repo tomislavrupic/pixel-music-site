@@ -4,7 +4,9 @@ Public product page and signed app downloads. Application source remains in the 
 
 ## PXL Music 0.5.1
 
-The site features native Create, Library, Voice, Light mode and Taste screenshots and nine local recordings. Four full tracks lead the collection with Ruach FTW 4.6B v2 BF16. They are *Two Stops Past*, *Afterimage*, *Loose Change* and [*Human Error*](https://tomislavrupic.github.io/pixel-music-site/#human-error). The public release includes the signed app ZIP, signed DMG and Sirius integration ZIP. The checksum file lists all three.
+The site features native Create, Library, Voice, Light mode and Taste screenshots and ten local recordings. Four full tracks lead the collection with Ruach FTW 4.6B v2 BF16. They are *Two Stops Past*, *Afterimage*, *Loose Change* and [*Human Error*](https://tomislavrupic.github.io/pixel-music-site/#human-error). The public release includes the signed app ZIP, signed DMG and Sirius integration ZIP. The checksum file lists all three.
+
+[*Glass Orchard*](https://tomislavrupic.github.io/pixel-music-site/#glass-orchard) previews [ACE Music](https://acemusic.ai) v1 Flash with the 4-bit MLX language model. It was rendered locally in a development build. The 0.5.1 download does not include Flash.
 
 ## Publishing
 
