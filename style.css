@@ -36,7 +36,35 @@ h3{letter-spacing:-.015em}
 @media(forced-colors:active){.hero h1 em{color:CanvasText}}
 .hero>.intro{grid-column:1;grid-row:3;position:static;max-width:540px;margin-bottom:0}
 .hero .intro .button{max-width:350px}
-.waveform-hero{grid-column:2;grid-row:1 / span 3;align-self:center;display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.waveform-hero{grid-column:2;grid-row:1 / span 3;align-self:center;display:block;position:relative;width:100%;aspect-ratio:1;overflow:hidden;border-radius:12px;border:1px solid var(--line);text-decoration:none}
+.waveform-hero img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.film-label{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:14px;padding:18% 6% 6%;background:linear-gradient(transparent,#030a10df);font:600 clamp(17px,1.45vw,22px) "Space Grotesk",sans-serif;letter-spacing:-.03em}
+.play-disc{display:grid;place-items:center;width:clamp(44px,4.3vw,60px);aspect-ratio:1;border-radius:50%;background:var(--signal);color:var(--bg);transition:transform .2s,box-shadow .2s}
+.waveform-hero:is(:hover,:focus-visible) .play-disc{transform:scale(1.06);box-shadow:0 0 24px #21e6c155}
+.film-time{margin-left:auto;font:14px ui-monospace,Menlo,monospace;color:#cde5ec}
+.hero-actions{display:flex;align-items:center;gap:12px clamp(18px,2vw,28px);flex-wrap:wrap}
+.hero-actions .button{flex:1 1 200px}
+.skill-link{display:inline-flex;align-items:center;gap:9px;padding:11px 0;color:var(--cyan);font-size:15px;text-decoration:none;font-weight:600}
+.skill-link:hover,.film-links a:hover,.film-replay:hover{color:var(--ink);text-decoration:underline}
+dialog.film-player{padding:0;background:#081217;color:var(--ink);border:1px solid #29424c;border-radius:14px;width:min(1120px,94vw,calc((100dvh - 138px)*16/9));max-width:96vw;max-height:96dvh;box-shadow:0 16px 90px #000a}
+.film-player::backdrop{background:#010609ee}
+html:has(.film-player[open]){overflow:hidden}
+.film-bar{display:flex;align-items:center;justify-content:space-between;padding:8px 18px;gap:8px}
+.film-bar h2{margin:0;font-size:clamp(20px,2vw,26px);font-weight:600}
+.film-close{display:grid;place-items:center;width:44px;height:44px;background:transparent;color:var(--ink);padding:0;border:0;border-radius:50%;cursor:pointer;margin-right:-8px}
+.film-close:hover{background:#192c33}
+.film-close:focus-visible{outline:2px solid var(--cyan)}
+.film-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.film-player .audio-error{padding:0 18px}
+.film-links{font-size:14px;padding-block:4px;flex-wrap:wrap}
+.film-links a{padding:12px 0;color:var(--cyan);text-decoration:none}
+.film-replay{margin-left:18px}
+@media(max-width:420px){.hero-actions{gap:4px 16px}.hero-actions .button{flex-basis:100%}.film-links{font-size:12px;padding-inline:12px}.film-label{gap:11px}}
+@media(max-height:500px) and (orientation:landscape){
+  dialog.film-player{width:min(94vw,calc((96dvh - 48px)*16/9))}
+  .film-bar{padding-block:0}
+  .film-links{display:none}
+}
 .hero>.signal-deck{grid-column:1 / -1;margin-top:48px}
 .hero>.specs{grid-column:1 / -1}
 
@@ -55,7 +83,7 @@ h3{letter-spacing:-.015em}
   .hero{grid-template-columns:minmax(0,1fr);padding-top:32px}
   .hero h1{font-size:clamp(32px,10.05vw,66px);margin:18px 0 24px}
   .hero>.eyebrow{font-size:11px}
-  .waveform-hero{grid-column:1;grid-row:3;aspect-ratio:1.28;object-fit:cover}
+  .waveform-hero{grid-column:1;grid-row:3;aspect-ratio:1.28}
   .hero>.intro{grid-row:4;max-width:none;margin-top:20px}
   .hero .intro p{font-size:16px;margin-bottom:20px}
   .hero .intro .button{max-width:none}
