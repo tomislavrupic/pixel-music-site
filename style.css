@@ -54,7 +54,23 @@ h1,h2,h3,.brand{font-family:Space Grotesk,-apple-system,BlinkMacSystemFont,sans-
 .sound-library{padding:50px 0 20px;border-top:1px solid var(--line)}
 .sound-library h2{margin-bottom:24px}
 .section-intro{color:var(--muted);max-width:740px;margin-bottom:32px}
-.sound-library .shot,.showcase .shot{border-radius:2px}
+.sound-library .shot,.showcase .shot{border-radius:12px}
+.studio-gallery{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.studio-gallery input{position:absolute;width:1px;height:1px;opacity:0}
+.studio-gallery label{display:grid;place-items:center;min-height:42px;padding:0 18px;font-size:14px;font-weight:600;cursor:pointer;border:1px solid #31434d;border-radius:8px;color:#b5c7d4}
+.studio-gallery label:hover{color:var(--ink);border-color:#47c9ff}
+.studio-gallery input:focus-visible+label,.studio-gallery a:focus-visible{outline:2px solid #47c9ff;outline-offset:3px}
+.studio-gallery input:checked+label{color:#39efc5;background:linear-gradient(100deg,#12312e,#0b1922);border-color:#1b856c}
+.studio-gallery figure{display:none;order:1;flex:0 0 100%;min-width:0;margin:12px 0 0}
+.studio-gallery input:checked+label+figure{display:block}
+.studio-gallery figcaption{display:flex;align-items:baseline;gap:20px;justify-content:space-between;margin-bottom:0}
+.studio-gallery figcaption a{white-space:nowrap;color:#58ccff}
+@media(max-width:620px){
+  .studio-gallery{gap:6px}
+  .studio-gallery label{flex:auto;font-size:13px;padding:0 10px}
+  .studio-gallery figcaption{gap:12px;font-size:12px}
+  #studio .section-label{gap:12px;flex-wrap:wrap}
+}
 .sound-library .shot:hover,.showcase .shot:hover{transform:none}
 @media(max-width:700px){.waveform-hero{width:min(100%,440px);padding:8px 0 22px}.sound-library{padding-top:36px}.detail-art .caption{font-size:11px}}
 
@@ -98,5 +114,30 @@ h1,h2,h3,.brand{font-family:Space Grotesk,-apple-system,BlinkMacSystemFont,sans-
 .demo-lyrics pre{font-family:inherit;font-size:13px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0 0}
 @media(max-width:700px){.listen-description{min-height:0}}
 
-/* The artist-selected full song leads the demo collection. */
-.listen-card.featured-demo{grid-column:1 / -1;border-color:var(--cyan)}
+/* The three FTW recordings share the opening row on wide screens. */
+.listen-card{border-radius:12px}
+.listen-card-heading img{border-radius:8px}
+.listen-card.featured-demo{
+  border:1px solid transparent;
+  background:linear-gradient(#0b171c,#0b171c) padding-box,
+             linear-gradient(110deg,#21e6c1a6,#47c9ffa6) border-box;
+}
+.featured-demo .listen-model{color:#40dbd4}
+@media(min-width:701px){
+  .listen-grid{align-items:start}
+  .featured-demo .listen-description{min-height:4.8em}
+  .listen-grid .listen-card:last-child:nth-child(odd){grid-column:1 / -1}
+}
+
+@media(min-width:1180px){
+  .listen-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .listen-card{grid-column:span 2}
+  .listen-card:nth-child(4),.listen-card:nth-child(5){grid-column:span 3}
+  .featured-demo .listen-description{min-height:6.4em}
+  .featured-demo .listen-card-heading img{width:72px;height:72px}
+  .featured-demo .listen-card-heading{min-height:94px;gap:14px}
+}
+
+@media(min-width:1180px) and (max-width:1380px){
+  .featured-demo .listen-card-heading{min-height:116px}
+}
